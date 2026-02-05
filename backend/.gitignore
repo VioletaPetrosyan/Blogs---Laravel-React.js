@@ -1,0 +1,8 @@
+/vendor
+/node_modules
+.env
+.env.backup
+.phpunit.result.cache
+storage/*.key
+bootstrap/cache/*.php
+!bootstrap/cache/.gitkeep
